@@ -1,0 +1,1 @@
+date,branch,commit,model,setting,lr,batch_size,optimizer,epochs,seed,split,val_acc,test_acc,test_f1,unseen_gen_acc,train_time_min,notes
