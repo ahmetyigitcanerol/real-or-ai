@@ -2,6 +2,8 @@
 
 BLG561E Deep Learning, Fall 2026 — Ahmet Yiğit Can Erol, Ayça Durgut, Mungunsarnai Tumurkhuu
 
+Repo: https://github.com/ahmetyigitcanerol/real-or-ai
+
 ## Klasör yapısı
 ```
 data/          Görseller BURADA DEĞİL (Drive'da). Sadece manifest.csv repoda.
