@@ -1,0 +1,19 @@
+{
+  "A_original_metadata": {
+    "acc": 1.0,
+    "auc": 1.0
+  },
+  "B_lowlevel_224crop": {
+    "acc": 0.742,
+    "auc": 0.795
+  },
+  "B_single_feature_auc": {
+    "brightness": 0.527,
+    "contrast": 0.534,
+    "saturation": 0.522,
+    "sharpness": 0.632,
+    "hf_energy": 0.672,
+    "blockiness": 0.778,
+    "png_bpp": 0.658
+  }
+}

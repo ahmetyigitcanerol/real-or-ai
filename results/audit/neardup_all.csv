@@ -1,0 +1,12 @@
+a,b,kind,cosine,orb_inliers,split_a,split_b,same_group,crosses_split
+s177,s179,team-team,0.9,203,train,train,False,False
+s243,s251,team-team,0.713,152,train,train,False,False
+s245,s254,team-team,0.804,87,val,test,False,True
+s249,s257,team-team,0.864,600,train,val,False,True
+s272,s273,team-team,0.905,-1,val,train,False,True
+s312,s326,team-team,0.788,256,train,val,False,True
+s315,s350,team-team,0.771,235,train,train,False,False
+s327,s328,team-team,0.786,177,train,train,False,False
+a003,a145,ayca-ayca,0.908,-1,val,val,True,False
+a045,a216,ayca-ayca,0.703,196,train,train,True,False
+a176,a290,ayca-ayca,0.744,161,train,train,True,False

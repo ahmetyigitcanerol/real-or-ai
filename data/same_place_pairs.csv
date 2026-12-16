@@ -1,0 +1,12 @@
+a,b,source,note
+s245,s254,neardup 2026-12-15,same rooftops; val-test
+s249,s257,neardup 2026-12-15,same white building and palm; train-val
+s272,s273,neardup 2026-12-15,same coastline; val-train
+s312,s326,neardup 2026-12-15,same cactus wall; train-val
+s177,s179,neardup 2026-12-15,ORB 203 inliers; both train
+s243,s251,neardup 2026-12-15,ORB 152 inliers; both train
+s315,s350,neardup 2026-12-15,ORB 235 inliers; both train
+s327,s328,neardup 2026-12-15,ORB 177 inliers; both train
+s334,s317,visual check 2026-12-14,same place; test-train (missed by neardup)
+s225,s223,visual check 2026-12-14,same place; test-train (missed by neardup)
+s238,s248,visual check 2026-12-14,same place; test-train (missed by neardup)

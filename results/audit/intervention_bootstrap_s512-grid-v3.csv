@@ -1,0 +1,13 @@
+model,train,test,target,n_real,n_ai,dauc,ci_lo,ci_hi,seeds,same_sign
+deit_tiny,chatgpt+sdxl,gemini,gemini_team,88,85,0.0394,0.0063,0.0735,+0.042 +0.022 +0.034,1
+deit_tiny,gemini,gemini,gemini_team,88,85,0.0088,-0.0003,0.0199,+0.015 +0.008 +0.012,1
+deit_tiny,gemini,chatgpt,chatgpt,88,65,-0.0016,-0.0157,0.0122,+0.010 -0.001 -0.021,0
+deit_tiny,gemini,sdxl,sdxl,88,42,0.016,-0.0116,0.0449,+0.031 +0.004 +0.004,1
+deit_tiny,gemini+chatgpt,sdxl,sdxl,88,42,0.0354,0.0135,0.0622,+0.030 +0.039 +0.029,1
+deit_tiny,gemini+sdxl,chatgpt,chatgpt,88,65,0.0007,-0.018,0.0191,-0.006 +0.006 -0.001,0
+resnet18,chatgpt+sdxl,gemini,gemini_team,88,85,0.0548,0.0176,0.092,+0.039 +0.023 +0.081,1
+resnet18,gemini,gemini,gemini_team,88,85,0.0102,-0.0033,0.0265,+0.009 +0.022 -0.000,0
+resnet18,gemini,chatgpt,chatgpt,88,65,-0.0066,-0.0292,0.0135,-0.008 -0.005 -0.013,1
+resnet18,gemini,sdxl,sdxl,88,42,-0.0192,-0.049,0.0106,-0.009 -0.018 -0.028,1
+resnet18,gemini+chatgpt,sdxl,sdxl,88,42,0.0409,0.0157,0.0698,+0.032 +0.046 +0.037,1
+resnet18,gemini+sdxl,chatgpt,chatgpt,88,65,-0.0196,-0.0505,0.0077,-0.018 -0.017 -0.029,1

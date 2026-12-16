@@ -1,10 +1,14 @@
-torch
+torch>=2.3
 torchvision
-timm
+timm>=0.9
 numpy
 pandas
 scikit-learn
 matplotlib
 Pillow
+pillow-heif
+opencv-python
 tqdm
 nbstripout
+# only for scripts/gen_sdxl.py:
+# diffusers>=0.30 transformers accelerate safetensors
