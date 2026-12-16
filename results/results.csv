@@ -93,3 +93,5 @@ date,branch,commit,model,setting,lr,batch_size,optimizer,epochs,seed,split,val_a
 2026-12-15,docs-readme,2748873,resnet18,train=gemini;test=gemini+chatgpt+sdxl,0.001,32,AdamW,30,0,scene-grouped 70/15/15 seed42,0.8898,0.8787,0.8497,0.7718,2.1,s512 kfold run=resnet18_gemini_s0_1215-233200
 2026-12-15,docs-readme,2748873,deit_tiny,train=gemini;test=gemini+chatgpt+sdxl,0.0001,32,AdamW,30,0,scene-grouped 70/15/15 seed42,0.9012,0.8686,0.8166,0.8106,2.1,s512 kfold run=deit_tiny_gemini_s0_1215-233508
 2026-12-15,docs-readme,2748873,resnet18,train=gemini;test=gemini+chatgpt+sdxl,0.001,32,AdamW,30,0,scene-grouped 70/15/15 seed42,0.8930,0.8559,0.8172,0.7397,2.1,s512 kfold run=resnet18_gemini_s0_1215-233816
+2026-12-16,data-pipeline,590d22b,resnet18,train=gemini;test=gemini+chatgpt+sdxl,0.001,32,AdamW,30,0,scene-grouped 70/15/15 seed42,0.8768,0.8531,0.8268,0.7299,2.9,s512 grid-clean run=resnet18_gemini_s0_1216-204019
+2026-12-16,data-pipeline,590d22b,resnet18,train=gemini+sdxl;test=chatgpt,0.001,32,AdamW,30,0,scene-grouped 70/15/15 seed42,0.8367,,,0.7277,3.5,s512 grid-clean run=resnet18_gemini+sdxl_s0_1216-204442
