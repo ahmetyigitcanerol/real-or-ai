@@ -9,7 +9,7 @@ $tpl = ".github\pull_request_template.md"
 if (Test-Path $tpl) {
   $lines = Get-Content $tpl -Encoding UTF8
   $new = $lines | ForEach-Object {
-    if ($_ -like '*`splits/`*') { "- [ ] Split'ler ``data/pairs.csv``'deki dondurulmuş ``split`` sütunundan geldi (yeni random_split yok)" } else { $_ }
+    if ($_ -match 'splits/') { "- [ ] Split'ler ``data/pairs.csv``'deki dondurulmuş ``split`` sütunundan geldi (yeni random_split yok)" } else { $_ }
   }
   if (($new -join "`n") -ne ($lines -join "`n")) {
     [IO.File]::WriteAllLines((Resolve-Path $tpl), $new, (New-Object Text.UTF8Encoding $false))

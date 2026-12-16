@@ -5,7 +5,7 @@
 <!-- Hangi split, hangi seed, sonuç results.csv'ye eklendi mi? -->
 
 ## Kontrol listesi
-- [ ] `splits/` altındaki ortak bölme dosyası kullanıldı (yeni random_split yok)
+- [ ] Split'ler `data/pairs.csv`'deki dondurulmuş `split` sütunundan geldi (yeni random_split yok)
 - [ ] Notebook çıktıları temizlendi (nbstripout)
 - [ ] Görsel / model ağırlığı commit edilmedi
 - [ ] Sonuç `results/results.csv`'ye eklendi
