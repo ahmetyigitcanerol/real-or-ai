@@ -2,6 +2,13 @@
 data/*
 !data/.gitkeep
 !data/manifest.csv
+!data/pairs.csv
+!data/prompts_all.csv
+!data/rename_map.csv
+!data/manifest_s512.csv
+!data/manifest_s512_team.csv
+!data/ayca_near_dups.csv
+!data/same_place_pairs.csv
 *.jpg
 *.jpeg
 *.png
@@ -12,7 +19,7 @@ data/*
 *.ckpt
 *.safetensors
 checkpoints/
-runs/
+/runs/
 wandb/
 
 # --- Python ---

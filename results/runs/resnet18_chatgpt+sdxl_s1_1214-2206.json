@@ -1,0 +1,873 @@
+{
+  "run": "resnet18_chatgpt+sdxl_s1_1214-2206",
+  "args": {
+    "model": "resnet18",
+    "train_gens": [
+      "chatgpt",
+      "sdxl"
+    ],
+    "test_gens": [
+      "gemini"
+    ],
+    "manifest": "data\\manifest_s512.csv",
+    "images": "data\\processed_s512",
+    "epochs": 15,
+    "batch_size": 32,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "eval_crops": 5,
+    "no_aug": false,
+    "no_pretrained": false,
+    "seed": 1,
+    "workers": 4,
+    "limit": 0,
+    "notes": "s512 grid"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6882697306573391,
+      "val_acc": 0.575,
+      "val_n": 120,
+      "val_auc": 0.6060267857142858,
+      "val_f1": 0.5048543689320388,
+      "val_real_acc": 0.7678571428571429,
+      "val_ai_acc": 0.40625
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6762217469513416,
+      "val_acc": 0.675,
+      "val_n": 120,
+      "val_auc": 0.7067522321428571,
+      "val_f1": 0.6548672566371682,
+      "val_real_acc": 0.7857142857142857,
+      "val_ai_acc": 0.578125
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6518721878528595,
+      "val_acc": 0.6583333333333333,
+      "val_n": 120,
+      "val_auc": 0.767578125,
+      "val_f1": 0.594059405940594,
+      "val_real_acc": 0.875,
+      "val_ai_acc": 0.46875
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6276348941028118,
+      "val_acc": 0.725,
+      "val_n": 120,
+      "val_auc": 0.7845982142857143,
+      "val_f1": 0.7226890756302521,
+      "val_real_acc": 0.7857142857142857,
+      "val_ai_acc": 0.671875
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.614856380969286,
+      "val_acc": 0.6583333333333333,
+      "val_n": 120,
+      "val_auc": 0.7896205357142858,
+      "val_f1": 0.6019417475728155,
+      "val_real_acc": 0.8571428571428571,
+      "val_ai_acc": 0.484375
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.599253598600626,
+      "val_acc": 0.6583333333333333,
+      "val_n": 120,
+      "val_auc": 0.794921875,
+      "val_f1": 0.594059405940594,
+      "val_real_acc": 0.875,
+      "val_ai_acc": 0.46875
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5407711435109377,
+      "val_acc": 0.7,
+      "val_n": 120,
+      "val_auc": 0.8169642857142858,
+      "val_f1": 0.6538461538461539,
+      "val_real_acc": 0.8928571428571429,
+      "val_ai_acc": 0.53125
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5536233559250832,
+      "val_acc": 0.725,
+      "val_n": 120,
+      "val_auc": 0.8317522321428572,
+      "val_f1": 0.6857142857142857,
+      "val_real_acc": 0.9107142857142857,
+      "val_ai_acc": 0.5625
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.514926053583622,
+      "val_acc": 0.7583333333333333,
+      "val_n": 120,
+      "val_auc": 0.8504464285714286,
+      "val_f1": 0.7387387387387387,
+      "val_real_acc": 0.8928571428571429,
+      "val_ai_acc": 0.640625
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5025434903800488,
+      "val_acc": 0.7583333333333333,
+      "val_n": 120,
+      "val_auc": 0.8666294642857143,
+      "val_f1": 0.7786259541984732,
+      "val_real_acc": 0.7142857142857143,
+      "val_ai_acc": 0.796875
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.4864900577813387,
+      "val_acc": 0.8166666666666667,
+      "val_n": 120,
+      "val_auc": 0.87890625,
+      "val_f1": 0.8166666666666667,
+      "val_real_acc": 0.875,
+      "val_ai_acc": 0.765625
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.4621959552168846,
+      "val_acc": 0.8083333333333333,
+      "val_n": 120,
+      "val_auc": 0.8844866071428571,
+      "val_f1": 0.8099173553719008,
+      "val_real_acc": 0.8571428571428571,
+      "val_ai_acc": 0.765625
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.486671494320035,
+      "val_acc": 0.8083333333333333,
+      "val_n": 120,
+      "val_auc": 0.8883928571428571,
+      "val_f1": 0.8067226890756303,
+      "val_real_acc": 0.875,
+      "val_ai_acc": 0.75
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.4662515353411436,
+      "val_acc": 0.8083333333333333,
+      "val_n": 120,
+      "val_auc": 0.8858816964285715,
+      "val_f1": 0.8067226890756303,
+      "val_real_acc": 0.875,
+      "val_ai_acc": 0.75
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.47864238917827606,
+      "val_acc": 0.8083333333333333,
+      "val_n": 120,
+      "val_auc": 0.8844866071428571,
+      "val_f1": 0.8067226890756303,
+      "val_real_acc": 0.875,
+      "val_ai_acc": 0.75
+    }
+  ],
+  "best_val": {
+    "epoch": 13,
+    "train_loss": 0.486671494320035,
+    "val_acc": 0.8083333333333333,
+    "val_n": 120,
+    "val_auc": 0.8883928571428571,
+    "val_f1": 0.8067226890756303,
+    "val_real_acc": 0.875,
+    "val_ai_acc": 0.75
+  },
+  "test": {
+    "gemini": {
+      "acc": 0.5535714285714286,
+      "n": 112,
+      "auc": 0.5966198979591837,
+      "f1": 0.375,
+      "real_acc": 0.8392857142857143,
+      "ai_acc": 0.26785714285714285,
+      "preds": [
+        [
+          "real/s026_real.png",
+          "s026",
+          0,
+          0.36997
+        ],
+        [
+          "gemini/s026_gemini.png",
+          "s026",
+          1,
+          0.55826
+        ],
+        [
+          "real/s027_real.png",
+          "s027",
+          0,
+          0.14429
+        ],
+        [
+          "gemini/s027_gemini.png",
+          "s027",
+          1,
+          0.23681
+        ],
+        [
+          "real/s035_real.png",
+          "s035",
+          0,
+          0.40008
+        ],
+        [
+          "gemini/s035_gemini.png",
+          "s035",
+          1,
+          0.56631
+        ],
+        [
+          "real/s056_real.png",
+          "s056",
+          0,
+          0.51915
+        ],
+        [
+          "gemini/s056_gemini.png",
+          "s056",
+          1,
+          0.64696
+        ],
+        [
+          "real/s068_real.png",
+          "s068",
+          0,
+          0.41345
+        ],
+        [
+          "gemini/s068_gemini.png",
+          "s068",
+          1,
+          0.37891
+        ],
+        [
+          "real/s069_real.png",
+          "s069",
+          0,
+          0.5614
+        ],
+        [
+          "gemini/s069_gemini.png",
+          "s069",
+          1,
+          0.57264
+        ],
+        [
+          "real/s077_real.png",
+          "s077",
+          0,
+          0.34869
+        ],
+        [
+          "gemini/s077_gemini.png",
+          "s077",
+          1,
+          0.38657
+        ],
+        [
+          "real/s081_real.png",
+          "s081",
+          0,
+          0.12496
+        ],
+        [
+          "gemini/s081_gemini.png",
+          "s081",
+          1,
+          0.221
+        ],
+        [
+          "real/s089_real.png",
+          "s089",
+          0,
+          0.32486
+        ],
+        [
+          "gemini/s089_gemini.png",
+          "s089",
+          1,
+          0.38242
+        ],
+        [
+          "real/s093_real.png",
+          "s093",
+          0,
+          0.28196
+        ],
+        [
+          "gemini/s093_gemini.png",
+          "s093",
+          1,
+          0.50726
+        ],
+        [
+          "real/s103_real.png",
+          "s103",
+          0,
+          0.2532
+        ],
+        [
+          "gemini/s103_gemini.png",
+          "s103",
+          1,
+          0.41534
+        ],
+        [
+          "real/s107_real.png",
+          "s107",
+          0,
+          0.23574
+        ],
+        [
+          "gemini/s107_gemini.png",
+          "s107",
+          1,
+          0.23257
+        ],
+        [
+          "real/s110_real.png",
+          "s110",
+          0,
+          0.24818
+        ],
+        [
+          "gemini/s110_gemini.png",
+          "s110",
+          1,
+          0.43203
+        ],
+        [
+          "real/s122_real.png",
+          "s122",
+          0,
+          0.77238
+        ],
+        [
+          "gemini/s122_gemini.png",
+          "s122",
+          1,
+          0.36537
+        ],
+        [
+          "real/s124_real.png",
+          "s124",
+          0,
+          0.3898
+        ],
+        [
+          "gemini/s124_gemini.png",
+          "s124",
+          1,
+          0.38295
+        ],
+        [
+          "real/s134_real.png",
+          "s134",
+          0,
+          0.65969
+        ],
+        [
+          "gemini/s134_gemini.png",
+          "s134",
+          1,
+          0.5965
+        ],
+        [
+          "real/s147_real.png",
+          "s147",
+          0,
+          0.50673
+        ],
+        [
+          "gemini/s147_gemini.png",
+          "s147",
+          1,
+          0.50047
+        ],
+        [
+          "real/s151_real.png",
+          "s151",
+          0,
+          0.30518
+        ],
+        [
+          "gemini/s151_gemini.png",
+          "s151",
+          1,
+          0.30502
+        ],
+        [
+          "real/s153_real.png",
+          "s153",
+          0,
+          0.31315
+        ],
+        [
+          "gemini/s153_gemini.png",
+          "s153",
+          1,
+          0.2393
+        ],
+        [
+          "real/s167_real.png",
+          "s167",
+          0,
+          0.30688
+        ],
+        [
+          "gemini/s167_gemini.png",
+          "s167",
+          1,
+          0.35281
+        ],
+        [
+          "real/s174_real.png",
+          "s174",
+          0,
+          0.29941
+        ],
+        [
+          "gemini/s174_gemini.png",
+          "s174",
+          1,
+          0.49764
+        ],
+        [
+          "real/s184_real.png",
+          "s184",
+          0,
+          0.24824
+        ],
+        [
+          "gemini/s184_gemini.png",
+          "s184",
+          1,
+          0.30351
+        ],
+        [
+          "real/s185_real.png",
+          "s185",
+          0,
+          0.46114
+        ],
+        [
+          "gemini/s185_gemini.png",
+          "s185",
+          1,
+          0.67862
+        ],
+        [
+          "real/s203_real.png",
+          "s203",
+          0,
+          0.50167
+        ],
+        [
+          "gemini/s203_gemini.png",
+          "s203",
+          1,
+          0.42213
+        ],
+        [
+          "real/s214_real.png",
+          "s214",
+          0,
+          0.30911
+        ],
+        [
+          "gemini/s214_gemini.png",
+          "s214",
+          1,
+          0.49348
+        ],
+        [
+          "real/s217_real.png",
+          "s217",
+          0,
+          0.56249
+        ],
+        [
+          "gemini/s217_gemini.png",
+          "s217",
+          1,
+          0.6595
+        ],
+        [
+          "real/s218_real.png",
+          "s218",
+          0,
+          0.48942
+        ],
+        [
+          "gemini/s218_gemini.png",
+          "s218",
+          1,
+          0.60836
+        ],
+        [
+          "real/s220_real.png",
+          "s220",
+          0,
+          0.38065
+        ],
+        [
+          "gemini/s220_gemini.png",
+          "s220",
+          1,
+          0.58534
+        ],
+        [
+          "real/s225_real.png",
+          "s225",
+          0,
+          0.28657
+        ],
+        [
+          "gemini/s225_gemini.png",
+          "s225",
+          1,
+          0.42881
+        ],
+        [
+          "real/s233_real.png",
+          "s233",
+          0,
+          0.47114
+        ],
+        [
+          "gemini/s233_gemini.png",
+          "s233",
+          1,
+          0.56904
+        ],
+        [
+          "real/s236_real.png",
+          "s236",
+          0,
+          0.22358
+        ],
+        [
+          "gemini/s236_gemini.png",
+          "s236",
+          1,
+          0.28615
+        ],
+        [
+          "real/s238_real.png",
+          "s238",
+          0,
+          0.15685
+        ],
+        [
+          "gemini/s238_gemini.png",
+          "s238",
+          1,
+          0.30943
+        ],
+        [
+          "real/s239_real.png",
+          "s239",
+          0,
+          0.49755
+        ],
+        [
+          "gemini/s239_gemini.png",
+          "s239",
+          1,
+          0.42657
+        ],
+        [
+          "real/s241_real.png",
+          "s241",
+          0,
+          0.18812
+        ],
+        [
+          "gemini/s241_gemini.png",
+          "s241",
+          1,
+          0.29105
+        ],
+        [
+          "real/s252_real.png",
+          "s252",
+          0,
+          0.25213
+        ],
+        [
+          "gemini/s252_gemini.png",
+          "s252",
+          1,
+          0.28428
+        ],
+        [
+          "real/s253_real.png",
+          "s253",
+          0,
+          0.30466
+        ],
+        [
+          "gemini/s253_gemini.png",
+          "s253",
+          1,
+          0.16893
+        ],
+        [
+          "real/s254_real.png",
+          "s254",
+          0,
+          0.23774
+        ],
+        [
+          "gemini/s254_gemini.png",
+          "s254",
+          1,
+          0.46108
+        ],
+        [
+          "real/s261_real.png",
+          "s261",
+          0,
+          0.23528
+        ],
+        [
+          "gemini/s261_gemini.png",
+          "s261",
+          1,
+          0.38994
+        ],
+        [
+          "real/s264_real.png",
+          "s264",
+          0,
+          0.42485
+        ],
+        [
+          "gemini/s264_gemini.png",
+          "s264",
+          1,
+          0.39959
+        ],
+        [
+          "real/s265_real.png",
+          "s265",
+          0,
+          0.48503
+        ],
+        [
+          "gemini/s265_gemini.png",
+          "s265",
+          1,
+          0.57897
+        ],
+        [
+          "real/s269_real.png",
+          "s269",
+          0,
+          0.43955
+        ],
+        [
+          "gemini/s269_gemini.png",
+          "s269",
+          1,
+          0.41019
+        ],
+        [
+          "real/s270_real.png",
+          "s270",
+          0,
+          0.42552
+        ],
+        [
+          "gemini/s270_gemini.png",
+          "s270",
+          1,
+          0.52716
+        ],
+        [
+          "real/s278_real.png",
+          "s278",
+          0,
+          0.22162
+        ],
+        [
+          "gemini/s278_gemini.png",
+          "s278",
+          1,
+          0.23516
+        ],
+        [
+          "real/s300_real.png",
+          "s300",
+          0,
+          0.15463
+        ],
+        [
+          "gemini/s300_gemini.png",
+          "s300",
+          1,
+          0.31523
+        ],
+        [
+          "real/s302_real.png",
+          "s302",
+          0,
+          0.40519
+        ],
+        [
+          "gemini/s302_gemini.png",
+          "s302",
+          1,
+          0.55361
+        ],
+        [
+          "real/s310_real.png",
+          "s310",
+          0,
+          0.59996
+        ],
+        [
+          "gemini/s310_gemini.png",
+          "s310",
+          1,
+          0.36877
+        ],
+        [
+          "real/s314_real.png",
+          "s314",
+          0,
+          0.1334
+        ],
+        [
+          "gemini/s314_gemini.png",
+          "s314",
+          1,
+          0.23448
+        ],
+        [
+          "real/s321_real.png",
+          "s321",
+          0,
+          0.27563
+        ],
+        [
+          "gemini/s321_gemini.png",
+          "s321",
+          1,
+          0.25191
+        ],
+        [
+          "real/s334_real.png",
+          "s334",
+          0,
+          0.26134
+        ],
+        [
+          "gemini/s334_gemini.png",
+          "s334",
+          1,
+          0.21426
+        ],
+        [
+          "real/s335_real.png",
+          "s335",
+          0,
+          0.37462
+        ],
+        [
+          "gemini/s335_gemini.png",
+          "s335",
+          1,
+          0.38985
+        ],
+        [
+          "real/s336_real.png",
+          "s336",
+          0,
+          0.41277
+        ],
+        [
+          "gemini/s336_gemini.png",
+          "s336",
+          1,
+          0.29697
+        ],
+        [
+          "real/s340_real.png",
+          "s340",
+          0,
+          0.35966
+        ],
+        [
+          "gemini/s340_gemini.png",
+          "s340",
+          1,
+          0.34612
+        ],
+        [
+          "real/s352_real.png",
+          "s352",
+          0,
+          0.23127
+        ],
+        [
+          "gemini/s352_gemini.png",
+          "s352",
+          1,
+          0.21502
+        ],
+        [
+          "real/s360_real.png",
+          "s360",
+          0,
+          0.29194
+        ],
+        [
+          "gemini/s360_gemini.png",
+          "s360",
+          1,
+          0.32963
+        ],
+        [
+          "real/s361_real.png",
+          "s361",
+          0,
+          0.439
+        ],
+        [
+          "gemini/s361_gemini.png",
+          "s361",
+          1,
+          0.41693
+        ],
+        [
+          "real/s375_real.png",
+          "s375",
+          0,
+          0.50844
+        ],
+        [
+          "gemini/s375_gemini.png",
+          "s375",
+          1,
+          0.42896
+        ]
+      ]
+    }
+  },
+  "train_min": 1.0499207337697347
+}

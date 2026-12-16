@@ -1,0 +1,25 @@
+model,train,test,kind,config,n_runs,auc,ai_recall,real_recall
+deit_tiny,gemini,chatgpt,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.835 ± 0.019,0.428 ± 0.114,0.933 ± 0.022
+deit_tiny,gemini,chatgpt@ayca,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.833 ± 0.023,0.413 ± 0.113,0.950 ± 0.023
+deit_tiny,gemini,chatgpt@team,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.829 ± 0.019,0.442 ± 0.125,0.908 ± 0.033
+deit_tiny,gemini,chatgpt~matched,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.819 ± 0.035,0.428 ± 0.114,0.918 ± 0.058
+deit_tiny,gemini,gemini,seen,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.949 ± 0.021,0.789 ± 0.113,0.933 ± 0.022
+deit_tiny,gemini,gemini@ayca,seen,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.923 ± 0.028,0.684 ± 0.158,0.950 ± 0.023
+deit_tiny,gemini,gemini@team,seen,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.963 ± 0.022,0.853 ± 0.090,0.908 ± 0.033
+deit_tiny,gemini,gemini~matched,seen,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.949 ± 0.022,0.789 ± 0.113,0.925 ± 0.025
+deit_tiny,gemini,sdxl,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.847 ± 0.025,0.537 ± 0.081,0.933 ± 0.022
+deit_tiny,gemini,sdxl@ayca,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.844 ± 0.045,0.506 ± 0.182,0.950 ± 0.023
+deit_tiny,gemini,sdxl@team,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.836 ± 0.023,0.546 ± 0.037,0.908 ± 0.033
+deit_tiny,gemini,sdxl~matched,UNSEEN,ep30 lr0.0001 manifest_s512_foldK.csv,5,0.829 ± 0.041,0.537 ± 0.081,0.906 ± 0.058
+resnet18,gemini,chatgpt,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.767 ± 0.036,0.467 ± 0.115,0.886 ± 0.019
+resnet18,gemini,chatgpt@ayca,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.752 ± 0.046,0.455 ± 0.094,0.889 ± 0.016
+resnet18,gemini,chatgpt@team,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.781 ± 0.037,0.478 ± 0.144,0.882 ± 0.045
+resnet18,gemini,chatgpt~matched,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.771 ± 0.034,0.467 ± 0.115,0.891 ± 0.043
+resnet18,gemini,gemini,seen,ep30 lr0.001 manifest_s512_foldK.csv,5,0.933 ± 0.011,0.836 ± 0.031,0.886 ± 0.019
+resnet18,gemini,gemini@ayca,seen,ep30 lr0.001 manifest_s512_foldK.csv,5,0.888 ± 0.013,0.707 ± 0.087,0.889 ± 0.016
+resnet18,gemini,gemini@team,seen,ep30 lr0.001 manifest_s512_foldK.csv,5,0.958 ± 0.017,0.910 ± 0.019,0.882 ± 0.045
+resnet18,gemini,gemini~matched,seen,ep30 lr0.001 manifest_s512_foldK.csv,5,0.935 ± 0.015,0.836 ± 0.031,0.893 ± 0.037
+resnet18,gemini,sdxl,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.766 ± 0.069,0.530 ± 0.086,0.886 ± 0.019
+resnet18,gemini,sdxl@ayca,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.742 ± 0.064,0.533 ± 0.103,0.889 ± 0.016
+resnet18,gemini,sdxl@team,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.775 ± 0.078,0.531 ± 0.082,0.882 ± 0.045
+resnet18,gemini,sdxl~matched,UNSEEN,ep30 lr0.001 manifest_s512_foldK.csv,5,0.768 ± 0.071,0.530 ± 0.086,0.868 ± 0.059
